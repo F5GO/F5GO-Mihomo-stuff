@@ -824,6 +824,7 @@ payload:
   - DOMAIN-SUFFIX,tech.mail.ru
   - DOMAIN-SUFFIX,tech.vk.ru
   - DOMAIN-SUFFIX,tera.mail.ru
+  - DOMAIN-SUFFIX,teedi.ru  
   - DOMAIN-SUFFIX,ticket.rzd.ru
   - DOMAIN-SUFFIX,tickets.widget.kinopoisk.ru
   - DOMAIN-SUFFIX,tidaltrek.mail.ru
