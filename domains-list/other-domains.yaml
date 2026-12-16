@@ -4,6 +4,7 @@ payload:
   - DOMAIN-SUFFIX,solitaire.net
   - DOMAIN-SUFFIX,notionusercontent.com
   - DOMAIN-SUFFIX,4pda.to
+  - DOMAIN-SUFFIX,huggingface.co  
 # Navidrome Lyrics  
   - DOMAIN-SUFFIX,lrclib.net
   - DOMAIN-SUFFIX,lrcmux.dev
